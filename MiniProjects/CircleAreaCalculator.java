@@ -1,3 +1,4 @@
+package MiniProjects;
 //Qn - can we use both Scanner Class and Math class together in same program?if yes then how?
 
 /*  Answer is - Yes, you can use the Scanner class and the Math class together in the same Java program.
