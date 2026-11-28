@@ -43,7 +43,7 @@ System.out.println(Double2);
 // lets do for boolean as well, like for booleans like flipping a coin
  
 
-boolean isHead=random.nextBoolean();
+boolean isHead =random.nextBoolean();
 
 if(isHead=true)
 {

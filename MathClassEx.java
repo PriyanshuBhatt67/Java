@@ -39,6 +39,6 @@ b =scanner.nextDouble();
 c= Math.sqrt(Math.pow(a,2)+ Math.pow(b,2));
 System.out.println("The Hypotenus side(C) is "  + c + " cm");
 
-scanner.close();
+scanner.close(); // Here this closing statement is necessary cuz we created Scanner Class & object in upper side
     }
 }
