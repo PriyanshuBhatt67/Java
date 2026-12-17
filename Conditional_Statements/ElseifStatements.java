@@ -1,3 +1,5 @@
+package Conditional_Statements;
+
 public class ElseifStatements {
     public static void main(String[] args) {
         // If statements= performs a block of code if its condition is true

@@ -52,7 +52,7 @@ public class EnhancedSwitchCase {
             case "Thursday" -> System.out.println("It is a weekday");
             case "Friday" -> System.out.println("It is a weekday");
             case "Saturday" -> System.out.println("It is a weekend");
-            case "Sunday" -> System.out.println("It is a weekend");
+           case "Sunday" -> System.out.println("It is weekend");
             default -> System.out.println(day+" it is not a day");
             // deafult statement act as an else statement
         }
