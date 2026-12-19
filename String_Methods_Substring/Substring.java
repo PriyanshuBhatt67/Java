@@ -2,7 +2,7 @@ package String_Methods_Substring;
 
 public class Substring {
     public static void main(String[] args) {
-        
+    
 
 // Substring() = A Method used to extract a portion of a string
 // prayog chae yesari garna sakxau ki kunae pani   variable maa  .substring(star,end);  wala scenario laagne    
