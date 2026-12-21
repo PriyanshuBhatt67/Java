@@ -1,3 +1,4 @@
+
 package Arrays;
 import  java.util.Scanner;
 /*Exercise 6 — User Input
@@ -22,7 +23,7 @@ public class Ex5 {
 // Now taking Uer input using Normal For Loop
      for(int i=0 ; i< marks.length;i++)
      {
-    System.out.println("Enter Marks of Student " + (i+1)  );
+    System.out.println("Enter Marks");
     marks[i] = scanner.nextInt();/*Here in this line what happens is 
     scanner.nextInt() takes an integer from the user.
  marks[i] identifies the current array position.
@@ -31,7 +32,7 @@ public class Ex5 {
      scanner.close();
 
 
-     // Now lets print them using Normal way
+     // Now lets print them using For Loop again
 
      System.out.println("First Student Marks(Or First Number) = "+ marks[0]);
      System.out.println("Second Student Marks(Or Second Number) = "+ marks[1]);
@@ -39,11 +40,5 @@ public class Ex5 {
      System.out.println("Fourth Student Marks(Or Fourth Number) = "+ marks[3]);
      System.out.println("Fifth Student Marks(Or Fifth Number) = "+ marks[4]);
 
-     // Yesari ni printing garna sakxau Using For Loop which is advance and useful way
-                for(int i =0;i<marks.length;i++ )
-                {
-          System.out.println("Student "+(1+i) + " Marks = "+ marks[i]);
-          
     }
-}
 }
