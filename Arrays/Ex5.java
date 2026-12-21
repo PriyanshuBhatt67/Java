@@ -1,7 +1,7 @@
 
 package Arrays;
 import  java.util.Scanner;
-/*Exercise 6 — User Input
+/*Exercise 5 — User Input
 
 Create an integer array of size 5.
 
