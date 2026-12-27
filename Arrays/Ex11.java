@@ -49,7 +49,9 @@ for(int i =0;i<Students.length;i++)
     System.out.println("Total Marks : " + sum);
  
     // Now Calculating Average Marks
-    double Average = (double) sum / Students.length;
+    double Average = (double) sum / Students.length;// Average is the total sum divided by the number of elements.
+    //  Casting helps preserve decimal results.
+
 
 // Now Displaying Average Marks
 System.out.println("Average Marks : " + Average);
