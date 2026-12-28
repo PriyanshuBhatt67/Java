@@ -23,7 +23,7 @@ for(int i = 0;i<numbers.length;i++)
         max = numbers[i];
     }
 }
-System.out.println("Max Number in this array is " +  max);
+System.out.println("Max Number in this array is " +  max); // For Displaying Maximum Number 
     }
 
 }
