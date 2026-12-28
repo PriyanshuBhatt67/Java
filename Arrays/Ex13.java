@@ -1,5 +1,5 @@
 package Arrays;
-/*Exercise 16 — Find Minimum
+/*Exercise 13 — Find Minimum
 
 Create an array:
 int[] numbers = {45, 20, 75, 5, 60, 30};

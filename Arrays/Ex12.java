@@ -1,6 +1,6 @@
 package Arrays;
 /*
-Exercise 15 — Find Maximum(maximum number khojna vanya ho among the all available elements)
+Exercise 12 — Find Maximum(maximum number khojna vanya ho among the all available elements)
 
 Create an array:
 int[] numbers = {15, 25, 10, 90, 45, 60};
