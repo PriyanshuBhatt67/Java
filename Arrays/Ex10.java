@@ -1,6 +1,6 @@
 package Arrays;
 import java.util.Scanner;
-/*Exercise 12 — User input
+/*Exercise 10 — User input
 
 Create an array of 5 integers.
 
