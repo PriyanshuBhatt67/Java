@@ -11,6 +11,11 @@ public class Counters {
 
         Counter is a variable, typically an integer , that changes by a fixed amount - often used to keep 
         track of how many times something occurs or to iterate.
+ Or 
+
+  A Counter Usually begins with an initial value; commonly 0 or 1, and Increases(Or Decreases) by a fixed amount
+  WhenEver an Event Occurs
+
 
         Usually we increase its value by 1 using ++
          */
@@ -25,7 +30,8 @@ public class Counters {
 if(i%3 == 0) // i ko value divisible by 3 huda maatrae yesh vitra ko code jaha counter xa tyaha jaane otherwise no
 {
     counter = counter + 1; /* or counter++ or counter +=counter  , yo line le hamro counter ko value
-    lai increase garxa by 1 . and yo logic le haamle yo important line bata aafno answer nikaaleu
+    lai increase garxa by 1 each time when the if condition is satisfied. and yo logic le haamle yo important line 
+    bata aafno answer nikaaleu
 */
 }
      }
