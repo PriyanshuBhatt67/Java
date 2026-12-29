@@ -13,8 +13,8 @@ public class Accumulators {
 
          OR
          
-         An Accumulator also starts from an initial value(usually 0) but instead of counting,it adds up values
-         each time the loop runs
+         An Accumulator also starts from an initial value(usually 0) but instead of counting,it adds up or Multiply 
+         values  each time the loop runs
         
         */
 
