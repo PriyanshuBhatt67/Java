@@ -40,11 +40,11 @@ int sum = 0; // accumulator
 // initialize garisake as in previous program garya thiye for further steps
 for(int i=0;i<Marks.length;i++) // 0 dekhi jaha samma last index xa tyaha samma Loop chalne
 {
-    if(max>Marks[i])
+    if(Marks[i]>max)
     {
 max = Marks[i];
     }
-    if(min<Marks[i])
+    if(Marks[i]<min)
     {
         min = Marks[i];
     }
