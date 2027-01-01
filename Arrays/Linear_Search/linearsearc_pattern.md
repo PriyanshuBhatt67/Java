@@ -1,4 +1,4 @@
-# Remember this important Linear Search pattern:
+# Remember This Important Linear Search Pattern:
 ```java
 int foundIndex = -1;
 
