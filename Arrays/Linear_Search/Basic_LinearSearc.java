@@ -28,6 +28,9 @@ public class Basic_LinearSearc {
         }
 
         System.out.println(" ");
+}
+
+}
 
         // System.out.println("===Better Way===");
 
@@ -47,6 +50,8 @@ public class Basic_LinearSearc {
           if(numbers[i]==target)
           {
           System.out.println("Element "+ target + " is found at index "+ i );
+          break; // yo use gareko so that Particular Array maa Targeted Element pailo choti nearest element mae
+          // rukos and further index haru maa tyo same element huda ni print na hos vanera  break  use gareko
           }
           
           }
@@ -60,6 +65,4 @@ public class Basic_LinearSearc {
         
         */
 
-    }
-
-}
+    
