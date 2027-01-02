@@ -40,8 +40,9 @@ public class UserInput_Search {
         }
        }
        // now writing code outside the for loop   for checking user input Target gareko element and found index  
-       if(foundIndex != -1) // yadi target element vetiyemaa(or foundIndex  doesn't equals to  -1  vayemaa).matlab ki valid vaye maa
-       {
+       if(foundIndex != -1) // matlab ki yadi Valid index maa Element found hunxa vane    Or
+       // yadi target element vetiyemaa(or foundIndex  doesn't equals to  -1  vayemaa).matlab ki valid vaye maa
+        {
         System.out.println("Element "+target+ " found at index "+ foundIndex);
        }
        else
